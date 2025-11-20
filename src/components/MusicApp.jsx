@@ -69,7 +69,7 @@ const MusicApp = ({ onHandleDark, mode }) => {
         setCurrentSong={setCurrentSong}
         setIsPlaying={setIsPlaying}
         currentImg={currentImg}
-        setCurrent Img={setCurrentImg}
+        setCurrentImg={setCurrentImg}
         setCurrentAlbumIndex={setCurrentAlbumIndex}
         setCurrentSongIndex={setCurrentSongIndex}
       />
